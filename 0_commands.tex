@@ -1,0 +1,278 @@
+\newcommand\headingb[1][default heading]{%
+{\bfseries\noindent #1 }}
+
+% heading it
+\newcommand\headingi[1][default heading]{%
+{\itshape\noindent #1 }}
+% Editorial
+\mathchardef\mhyphen="2D
+\newcommand\footnotetextplain[1]{%
+  \begingroup
+  \renewcommand\thefootnote{}\footnote{#1}%
+  \addtocounter{footnote}{-1}%
+  \endgroup
+}
+% math commands
+\newcommand{\defeq}{\gets}
+\newcommand{\bool}{\{0,1\}}
+\newcommand{\str}{\bool^*}
+% Runtimes
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+
+%\theoremstyle{lemma}
+\newtheorem{lemma}{Lemma}[section]
+
+
+%\theoremstyle{theorem}
+\newtheorem{theorem}{Theorem}[section]
+
+%\theoremstyle{proposition}
+\newtheorem{proposition}{Proposition}[section]
+
+%%%%%% Algorithms %%%%%%
+\newcommand\gen{\ensuremath{\mathsf{Gen}}\xspace}
+\newcommand\oracle{\ensuremath{\mathcal{O}}}
+\newcommand{\ggen}{\ensuremath{\mathsf{GGen}}}
+
+%%%%%% Primitives %%%%%%
+\newcommand{\DS}{\ensuremath{\mathsf{DS}}\xspace} % Digital Signatures
+
+%%%%%% Games %%%%%%
+\newcommand\privk{\ensuremath{\mathsf{PrivK}}}
+
+\newcommand\macforge{\ensuremath{\mathsf{MacForge}}}
+\newcommand\sigforge{\ensuremath{\mathsf{SigForge}}}
+\newcommand\auth{\ensuremath{\mathsf{Auth}}}
+\newcommand\ident{\ensuremath{\mathsf{Ident}}}
+\newcommand\hashcoll{\ensuremath{\mathsf{HashColl}}}
+\newcommand{\ExpEUFCMA}{\ensuremath{\mathsf{EUF}\mhyphen\mathsf{CMA}}}
+\newcommand{\sigO}{\sig\oracle}
+%%%%%% Groups %%%%%%
+\newaliascnt{game}{figure}
+\crefname{game}{Experiment}{Experiments}
+\DeclareFloatingEnvironment[ fileext=lop,
+listname={List de figure Partie 2}, name=Experiment, placement=tp, within=none]{game}
+\providecommand{\dpt}{\pcalgostyle{DPT}}
+% musig commands
+\newcommand{\mathsc}[1]{{\normalfont\textsc{#1}}}
+\newcommand{\musig}{\ensuremath{\mathsf{MuSig}}\xspace}
+\newcommand{\musigtwo}{\ensuremath{\mathsf{MuSig2}}\xspace}
+\newcommand{\musigtwostar}{\ensuremath{\mathsf{MuSig2^*}}\xspace}
+\newcommand{\musigbroken}{\ensuremath{\mathsf{InsecureMuSig}}\xspace}
+\newcommand{\musigdn}{\ensuremath{\mathsf{MuSig\textnormal{-}DN}}\xspace}
+\newcommand{\mbcj}{\ensuremath{\mathsf{mBCJ}}\xspace}
+\newcommand{\bn}{\ensuremath{\mathsf{BN}}\xspace}
+\newcommand{\cosi}{\ensuremath{\mathsf{CoSi}}\xspace}
+\newcommand{\msdlpop}{\ensuremath{\mathsf{MSDL\textnormal{-}pop}}\xspace}
+\newcommand{\frost}{\ensuremath{\mathsf{FROST}}\xspace}
+\newcommand{\frosti}{\ensuremath{\mathsf{FROST\textnormal{-}Interactive}}\xspace}
+\newcommand{\dwms}{\ensuremath{\mathsf{DWMS}}\xspace}
+\newcommand{\aceufcma}{\ensuremath{\mathsf{AC-EUF\textnormal{-}CMA}}\xspace}
+\newcommand{\robust}{\pcnotionstyle{ROBUST}}
+\newcommand{\wpriv}{\pcnotionstyle{wPRIV}}
+%\newcommand{\eufcma}{\ensuremath{\mathsf{EUF\textnormal{-}CMA}}\xspace}
+%\newcommand{\eufcmaalt}{\ensuremath{\mathsf{EUF\textnormal{-}CMA'}}\xspace}
+\newcommand{\correct}{\ensuremath{\mathsf{CORRECT}}\xspace}
+\newcommand{\dl}{\ensuremath{\mathsf{DL}}\xspace}
+\newcommand{\omdl}{\ensuremath{\mathsf{OMDL}}\xspace}
+\newcommand{\aomdl}{\ensuremath{\mathsf{AOMDL}}\xspace}
+\newcommand{\grgen}{\mathsf{GrGen}}
+\newcommand{\setup}{\mathsf{ParamSetup}}
+\newcommand{\keygen}{\mathsf{Gen}}
+\newcommand{\dkg}{\mathsf{DKG}}
+\newcommand{\keygeni}{\mathsf{KeyGen\text{-}I}}
+\newcommand{\keygenii}{\mathsf{KeyGen\text{-}II}}
+\newcommand{\keygeniii}{\mathsf{KeyGen\text{-}III}}
+\newcommand{\keygenfin}{\mathsf{KeyGenFin}}
+\newcommand{\prepround}{\mathsf{PreRound}}
+\newcommand{\nexttick}{\mathsf{NextTick}}
+\newcommand{\shareextr}{\mathsf{ShareExtr}}
+\newcommand{\reconstr}{\mathsf{Reconstr}}
+\newcommand{\prepval}{\mathsf{PreVal}}
+\newcommand{\prepagg}{\mathsf{PreAgg}}
+\newcommand{\signround}{\mathsf{SignRound}}
+\newcommand{\signval}{\mathsf{ShareVal}}
+\newcommand{\signagg}{\mathsf{SignAgg}}
+\newcommand{\lagrangecoeff}{\mathsf{Lagrange}}
+\NewDocumentCommand\lag{O{i}}{\ensuremath{\Lambda_{#1}}}
+\newcommand{\vrfy}{\mathsf{Vrfy}}
+\newcommand{\musigcoef}{\mathsf{KeyAggCoef}}
+\newcommand{\keyagg}{\mathsf{KeyAgg}}
+\newcommand{\keyaggbroken}{\mathsf{InsecureKeyAgg}}
+\newcommand{\inpgen}{\mathsf{InpGen}}
+
+\newcommand{\FDS}{\ensuremath{\mathsf{FDS}}}
+\newcommand{\VRF}{\ensuremath{\mathsf{VRF}}}
+\newcommand{\VUF}{\ensuremath{\mathsf{VUF}}}
+\newcommand{\keyUpdate}{\ensuremath{\mathsf{KUpd}}}
+\newcommand{\fsig}[1]{\ensuremath{\langle #1\rangle }}
+%%%% VRFs
+\newcommand{\vrfGen}{\ensuremath{\mathsf{Gen}}}
+
+\newcommand{\vrfProve}{\mathsf{VRF.Prove}}
+\newcommand{\vrfVrfy}{\mathsf{VRF.Vrfy}}
+\newcommand{\SK}{\mathsf{sk}}
+\newcommand{\PK}{\mathsf{pk}}
+\newcommand{\Role}{\mathsf{role}}
+\newcommand{\VerifySort}{\mathsf{VerifySort}}
+\newcommand{\CommSelection}{\mathsf{CommSelection}}
+\newcommand{\Committee}{\mathsf{Committee}}
+\newcommand{\Sort}{\mathsf{Sort}}
+\newcommand{\List}{\mathsf{List}}
+\newcommand{\Vote}{\mathsf{Vote}}
+\newcommand{\Round}{\mathsf{Round}}
+\newcommand{\zk}{\mathsf{zk}}
+\newcommand{\prove}{\mathsf{Prove}}
+\newcommand{\snark}{\mathsf{SNARK}}
+
+
+\newcommand{\Sortition}{\mathsf{Sortition}}
+\newcommand{\apk}{\wt{\pk}}
+\newcommand{\anL}{\langle L \rangle}
+\newcommand{\anS}{\langle S \rangle}
+\newcommand{\Hc}{H_{\mathrm{c}}}
+\newcommand{\ctrh}{\mathit{ctrh}}
+\newcommand{\ctrs}{\mathit{sidctr}}
+\newcommand{\ctrhagg}{\mathit{ctrh}_{\mathrm{agg}}}
+\newcommand{\ctrhsig}{\mathit{ctrh}_{\mathrm{sig}}}
+\newcommand{\ctrhnon}{\mathit{ctrh}_{\mathrm{non}}}
+\newcommand{\ctr}{\mathit{ctr}}
+\newcommand{\tX}{\widetilde{X}}
+\newcommand{\tx}{\tilde{x}}
+\newcommand{\ba}{\vect{a}}
+\newcommand{\bh}{\vect{h}}
+\newcommand{\bv}{\vect{v}}
+\newcommand{\DL}{\mathsc{DLog}}
+\newcommand{\ADL}{\mathsc{DLog}}
+\newcommand{\fork}{\mathsf{Fork}}
+\newcommand{\inp}{\pcvarstyle{inp}}
+\newcommand{\out}{\pcvarstyle{out}}
+\newcommand{\acc}{\pcvarstyle{acc}}
+\newcommand{\frk}{\pcvarstyle{frk}}
+%\newcommand{\bad}{\mathsf{Bad}}
+\newcommand{\alert}{\mathsf{Alert}}
+\newcommand{\tr}{\true}
+
+% from musig2 paper
+\renewcommand{\pcadvantagesuperstyle}[1]{\operatorname{{#1}}}
+\renewcommand{\pckeystyle}[1]{\ensuremath{\mathit{#1}}}
+\newcommand{\pcvarstyle}[1]{\ensuremath{\mathit{#1}}}
+
+\newcommand{\thres}{t}
+\newcommand{\groupsize}{n}
+\newcommand{\corrupted}{\pcvarstyle{Cor}}
+\newcommand{\dumped}{\pcvarstyle{Dmp}}
+\newcommand{\nonces}{\pcvarstyle{PreStates}}
+\newcommand{\signstates}{\pcvarstyle{SignStates}}
+
+\NewDocumentCommand\nonce{o}{\ensuremath{\rho\IfNoValueF{#1}{_{#1}}}}
+\NewDocumentCommand\prepstate{o}{\ensuremath{\mathit{state}\IfNoValueF{#1}{_{#1}}}}
+\newcommand{\partialsig}{\ensuremath{\sigma}}
+\newcommand{\fullsig}{\partialsig}
+\newcommand{\session}{\pcvarstyle{sid}}
+
+
+
+\newcommand{\signer}{\ensuremath{\mathcal{S}}}
+%\newcommand{\PK}{\ensuremath{PK}}
+\newcommand{\exec}[1]{\ensuremath{\langle #1\rangle}}
+\newcommand{\parameter}{\ensuremath{\mathsf{param}}}
+\newcommand{\indexSet}{\ensuremath{S}}
+\newcommand{\pinput}{\ensuremath{x}}
+\newcommand{\prand}{\ensuremath{r}}
+%\newcommand{\roundId}{\ensuremath{\textit{rid}}} removed
+\newcommand{\tickId}{\ensuremath{\textit{tid}}}
+\newcommand{\sendId}{\ensuremath{i}}
+\newcommand{\receiveId}{\ensuremath{j}}
+\newcommand{\tickSet}{\ensuremath{\mathit{T}}\xspace}
+\newcommand{\tickVec}{\ensuremath{\textbf{t}}}
+\newcommand{\request}{\ensuremath{\textit{req}}}
+\newcommand{\history}{\ensuremath{H}}
+\newcommand{\oracles}{\ensuremath{\textit{O}}}
+\newcommand{\dk}{\mathsf{dk}}
+\NewDocumentCommand\fml{mO{i}O{\indexSet}}{\ensuremath{\{#1_{#2}\}_{#2\in #3}}}
+\newcommand{\honestIndex}{\ensuremath{{i^\ast}}}
+
+\newcommand{\protrun}[2]{\langle #1 , #2 \rangle}
+
+% Cryptocode Pseudocode
+\newcommand{\pcas}{~\highlightkeyword{as}}
+\newcommand{\pcerror}{~\highlightkeyword{error}}
+\newcommand{\pcreceive}{\highlightkeyword{receive}}
+\newcommand{\pcsend}{\highlightkeyword{send}}
+\newcommandx*{\pcto}[3][1=\ ,2=\ ,3=]{#1\highlightkeyword[#3]{to}#2}
+\newcommandx*{\pcfrom}[3][1=\ ,2=\ ,3=]{#1\highlightkeyword[#3]{from}#2}
+\newcommand{\pcensure}{\highlightkeyword{ensure}}
+\newcommand{\pcparseas}[2]{\highlightkeyword{parse} #1 \highlightkeyword{as} #2}
+\newcommand{\pcreceivefrom}[2]{\highlightkeyword{upon~receive} #1 \pcfrom #2 \pcbegin}
+\newcommand{\pcsendto}[2]{\highlightkeyword{send} #1 \pcto #2}
+\newcommand{\pcsendtoas}[3]{\pcsendto{#1}{#2}~ \highlightkeyword{on~behalf~of}#3}
+\newcommand{\pcstopoutput}[2]{\highlightkeyword{Stop} #1 \text{ with output } #2}
+\newcommand\pcchoose{\highlightkeyword{choose}}
+\newcommand{\pcproc}{\highlightkeyword{proc}\pcbegin}
+\newcommand{\pcbreak}{\highlightkeyword{break}}
+\makeatletter % for auto indention without end...
+\newcommand\pcend{\@pc@decreaseindent}
+\newcommand\pcbegin{\@pc@increaseindent}
+\makeatother
+
+% mathsf highlighting style
+\newcommand{\pctake}{\highlightaltkeyword{take}}
+\newcommand{\pcarray}{\highlightaltkeyword[]{array}}
+
+% false and true are values, not keywords
+\renewcommand\pcfalse{\false}
+\renewcommand\pctrue{\tr}
+
+\createprocedureblock{procb}{center}{}{}{}
+\createpseudocodeblock{pseudob}{center}{}{}{}
+%
+
+\ifdefined\pcgame % HACK to make this compile for both Yannick as well as others
+\renewcommandx{\pcgame}[4][3=\adv,4=(\secpar)]{{\operatorname{#1}_{#2}^{#3}#4}}
+\else
+\newcommandx{\pcgame}[4][3=\adv,4=(\secpar)]{{\operatorname{#1}_{#2}^{#3}#4}}
+\fi
+\unless\ifdefined\pclinecomment
+\newcommand{\pclinecomment}[2][0em]{\hspace{#1}{\mbox{/\!\!/ } \text{\scriptsize#2}}}
+\fi
+\newcommand{\emptylist}{(\,)}
+\newcommand{\preproundo}{\Oracle{PreRound}}
+\newcommand{\signroundo}{\Oracle{SignRound}}
+\newcommand{\signaggo}{\Oracle{SignAgg}}
+\newcommand{\chalo}{\Oracle{Ch}}
+\newcommand{\keyaggo}{\Oracle{KeyAgg}}
+\newcommand{\pcsc}{\,;~}
+\newcommand{\agmacc}{26q^3/2^{\secpar}}
+\newcommand{\agmtime}{t + O(qN) \cdot t_{\rm exp} + O(q^3)}
+\newcommand{\startime}{t + O(qN) t_{\rm exp}}
+\newcommand{\q}{2q_h+q_s+1}
+\newcommand{\param}{\mathit{par}} % public parameters of the multisig scheme
+\newcommand{\gparam}{(\GG,p,g)}
+\newcommand{\ssum}{\textstyle \sum}
+\newcommand{\sprod}{\textstyle \prod}
+\newcommand{\Zpp}{\mathbb{Z}_p} % currently Z_p, could be redefined to be a subset of Z_p (if we generalize the range of Hsig, Hagg to a subset of Z_p)
+% HACK What was \pp before?
+\renewcommand{\pp}{p} % currently p, could be redefined to the size of \Zpp
+\newcommand{\tg}[3]{\tilde{\gamma}_{#1,#2,#3}}
+% session index and session max index
+\newcommand{\si}{k}
+\newcommand{\smax}{k_{\mathrm{max}}}
+\newcommand{\tK}{\widetilde{K}}
+\newcommand{\before}{\rightsquigarrow}
+
+
+% new algorithms
+\newcommand{\preproc}{\mathsf{Preprocess}}
+
+\newcommand{\cmark}{\ding{51}} % check mark
+\newcommand{\xmark}{\ding{55}} % cross mark
+% macros
+% \ifComments
+% \newcommand{\hien}[1]{{\noindent\color{brown!70!black}{{\small \textbf{#1 -- Hien}}}}}
+% \else
+% \newcommand{\hien}[1]{}
+% \fi
+
+

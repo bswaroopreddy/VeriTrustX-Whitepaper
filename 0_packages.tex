@@ -1,0 +1,79 @@
+%%%%%% Formating %%%%%%
+\usepackage[table,dvipsnames,svgnames]{xcolor}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{todonotes}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{todonotes}
+\usepackage{tikz}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumitem,amssymb}
+\usepackage{xspace}
+\usepackage{newfloat}
+\newlist{todolist}{itemize}{2}
+\setlist[todolist]{label=$\square$}
+\usepackage{aliascnt}  
+\usepackage{algorithm} 
+\usepackage{algpseudocode} 
+\usepackage{tikz}
+\usepackage{caption}
+\usepackage{subcaption}
+
+\usepackage{tikzpeople}
+\usepackage{pifont}
+\usetikzlibrary{decorations.pathreplacing}
+\usepackage{pifont}   % For check and cross symbols
+\usepackage{booktabs} % For professional tables
+
+
+\pgfdeclarelayer{background}
+\pgfsetlayers{background,main}
+
+
+\usetikzlibrary{
+positioning,
+arrows.meta,
+shadows.blur,
+backgrounds,
+fit,
+shadings
+}
+
+\pgfdeclarelayer{background}
+\pgfsetlayers{background,main}
+
+%%%%%% Maths %%%%%%
+\usepackage[
+	lambda,
+	operators,
+	advantage,
+	sets,
+	adversary,
+	landau,
+	probability,
+	notions,
+	logic,
+	ff,
+	mm,
+	primitives,
+	events,
+	complexity,
+	asymptotics,
+	keys]{cryptocode}
+\usetikzlibrary{fit}
+
+
+
+%%%%%% Others %%%%%%
+\usepackage[breaklinks=true]{hyperref}
+\hypersetup{
+     colorlinks   = true,
+     urlcolor=cyan,
+     linkcolor    = NavyBlue,
+     urlcolor     = NavyBlue,
+     citecolor    = NavyBlue,
+     filecolor    = NavyBlue,
+}
+\usepackage[capitalize,noabbrev,nameinlink]{cleveref}
